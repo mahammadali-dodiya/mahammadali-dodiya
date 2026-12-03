@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="6+ years in AI/ML and software, 7 projects shipped, 4 business AI agents built, 6 LLM platforms integrated">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+  <style>
+.in{opacity:0;animation:in .9s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}.d6{animation-delay:.85s}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.in{opacity:1}}</style>
+  <g class="in d1">
+      <rect x="0.5" y="0.5" width="285" height="128" rx="18" fill="#ffffff" fill-opacity=".035" stroke="#ffffff" stroke-opacity=".08"/>
+      <text x="26.5" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="url(#g)">6+</text>
+      <text x="26.5" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#9090a0">Years in AI/ML &amp; software</text>
+    </g><g class="in d2">
+      <rect x="305.5" y="0.5" width="285" height="128" rx="18" fill="#ffffff" fill-opacity=".035" stroke="#ffffff" stroke-opacity=".08"/>
+      <text x="331.5" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="url(#g)">7</text>
+      <text x="331.5" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#9090a0">Projects shipped</text>
+    </g><g class="in d3">
+      <rect x="610.5" y="0.5" width="285" height="128" rx="18" fill="#ffffff" fill-opacity=".035" stroke="#ffffff" stroke-opacity=".08"/>
+      <text x="636.5" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="url(#g)">4</text>
+      <text x="636.5" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#9090a0">Business AI agents built</text>
+    </g><g class="in d4">
+      <rect x="915.5" y="0.5" width="285" height="128" rx="18" fill="#ffffff" fill-opacity=".035" stroke="#ffffff" stroke-opacity=".08"/>
+      <text x="941.5" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="url(#g)">6</text>
+      <text x="941.5" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#9090a0">LLM platforms integrated</text>
+    </g>
+</svg>

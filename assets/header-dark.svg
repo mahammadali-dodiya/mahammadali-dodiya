@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Mahammadali Dodiya, AI Engineer: LLM Agents, RAG Systems, Fine-Tuning, Full-Stack AI">
+  <title>Mahammadali Dodiya, AI Engineer</title>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <radialGradient id="b1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".32"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b2"><stop offset="0" stop-color="#22d3ee" stop-opacity=".32"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".08"/></pattern>
+    <radialGradient id="fade" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="gm"><rect width="1200" height="400" fill="url(#fade)"/></mask>
+    <clipPath id="c"><rect width="1200" height="400" rx="24"/></clipPath>
+  </defs>
+  <style>
+    
+.in{opacity:0;animation:in .9s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}.d6{animation-delay:.85s}
+
+    .blob{animation:drift 18s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .b2{animation-delay:-9s}
+    @keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(50px,-25px) scale(1.12)}}
+    .word{opacity:0;animation:word 12s infinite}
+    .w0{animation-delay:0s}.w1{animation-delay:3s}.w2{animation-delay:6s}.w3{animation-delay:9s}
+    @keyframes word{0%{opacity:0;transform:translateY(14px)}3.0%,21.2%{opacity:1;transform:none}25.0%,100%{opacity:0;transform:translateY(-14px)}}
+    .dash{stroke-dasharray:4 7;animation:dash 1.4s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-22}}
+    .pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes pulse{0%,100%{transform:scale(1);opacity:.12}50%{transform:scale(1.6);opacity:.3}}
+    .live{animation:live 1.8s ease-in-out infinite}
+    @keyframes live{50%{opacity:.35}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}.in{opacity:1}}
+    @media (prefers-reduced-motion: reduce){.word{opacity:0}.w0{opacity:1}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="400" fill="#07070a"/>
+    <rect width="1200" height="400" fill="url(#grid)" mask="url(#gm)"/>
+    <ellipse class="blob" cx="240" cy="90" rx="420" ry="300" fill="url(#b1)"/>
+    <ellipse class="blob b2" cx="1000" cy="320" rx="380" ry="280" fill="url(#b2)"/>
+
+    <g class="in d1">
+      <circle class="live" cx="72" cy="83" r="5" fill="#34d399"/>
+      <text x="88" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#9090a0">AI ENGINEER  ·  GUJARAT, INDIA  ·  REMOTE</text>
+    </g>
+    <text class="in d2" x="62" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2.4" fill="#ededf0">Mahammadali Dodiya</text>
+    <g class="in d3">
+      <text x="64" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-0.8" fill="#9090a0">Building </text>
+      <text class="word w0" x="64" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-0.8"><tspan fill-opacity="0">Building </tspan><tspan fill="url(#g)">LLM Agents</tspan></text><text class="word w1" x="64" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-0.8"><tspan fill-opacity="0">Building </tspan><tspan fill="url(#g)">RAG Systems</tspan></text><text class="word w2" x="64" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-0.8"><tspan fill-opacity="0">Building </tspan><tspan fill="url(#g)">Fine-Tuning</tspan></text><text class="word w3" x="64" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-0.8"><tspan fill-opacity="0">Building </tspan><tspan fill="url(#g)">Full-Stack AI</tspan></text>
+    </g>
+    <text class="in d4" x="64" y="292" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#9090a0">I build production AI agents, RAG pipelines and the full-stack products around them.</text>
+    <g class="in d5">
+      <text x="64" y="346" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="url(#g)" font-weight="600">mhmdali.tech  ↗</text>
+    </g>
+
+    <path class="dash" d="M1010 200 L1010.0 72.0" stroke="url(#g)" stroke-width="1.4" fill="none" opacity=".75" style="animation-delay:-0.0s"/><path class="dash" d="M1010 200 L1143.1 160.4" stroke="url(#g)" stroke-width="1.4" fill="none" opacity=".75" style="animation-delay:-0.3s"/><path class="dash" d="M1010 200 L1092.3 303.6" stroke="url(#g)" stroke-width="1.4" fill="none" opacity=".75" style="animation-delay:-0.6s"/><path class="dash" d="M1010 200 L927.7 303.6" stroke="url(#g)" stroke-width="1.4" fill="none" opacity=".75" style="animation-delay:-0.8999999999999999s"/><path class="dash" d="M1010 200 L876.9 160.4" stroke="url(#g)" stroke-width="1.4" fill="none" opacity=".75" style="animation-delay:-1.2s"/>
+    <g class="in d2">
+      <circle class="pulse" cx="1010" cy="200" r="34" fill="url(#g)" opacity=".2"/>
+      <rect x="958" y="180" width="104" height="40" rx="12" fill="#07070a" stroke="url(#g)" stroke-width="1.5"/>
+      <text x="1010" y="205" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#ededf0">LLM</text>
+    </g>
+    <g class="in d2"><circle class="pulse" cx="1010.0" cy="72.0" r="15" fill="#8b5cf6" opacity=".18" style="animation-delay:0.0s"/>
+        <circle cx="1010.0" cy="72.0" r="5" fill="#8b5cf6"/>
+        <text x="1010.0" y="50.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9090a0">agents</text></g><g class="in d3"><circle class="pulse" cx="1143.1" cy="160.4" r="15" fill="#22d3ee" opacity=".18" style="animation-delay:0.45s"/>
+        <circle cx="1143.1" cy="160.4" r="5" fill="#22d3ee"/>
+        <text x="1143.1" y="138.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9090a0">rag</text></g><g class="in d4"><circle class="pulse" cx="1092.3" cy="303.6" r="15" fill="#8b5cf6" opacity=".18" style="animation-delay:0.9s"/>
+        <circle cx="1092.3" cy="303.6" r="5" fill="#8b5cf6"/>
+        <text x="1092.3" y="333.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9090a0">fine-tuning</text></g><g class="in d5"><circle class="pulse" cx="927.7" cy="303.6" r="15" fill="#22d3ee" opacity=".18" style="animation-delay:1.35s"/>
+        <circle cx="927.7" cy="303.6" r="5" fill="#22d3ee"/>
+        <text x="927.7" y="333.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9090a0">evals</text></g><g class="in d6"><circle class="pulse" cx="876.9" cy="160.4" r="15" fill="#8b5cf6" opacity=".18" style="animation-delay:1.8s"/>
+        <circle cx="876.9" cy="160.4" r="5" fill="#8b5cf6"/>
+        <text x="876.9" y="138.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9090a0">full-stack</text></g>
+    <rect width="1199" height="399" x=".5" y=".5" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+  </g>
+</svg>
