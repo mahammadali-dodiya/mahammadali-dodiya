@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Mahammadali Dodiya, AI Engineer: LLM Agents, RAG Systems, Fine-Tuning, Full-Stack AI" src="./assets/header-dark.svg" width="100%">
+  <img alt="Mahammadali Dodiya, AI Engineer: LLM Agents, RAG Systems, Fine-Tuned LLMs, Full-Stack AI" src="./assets/header-dark.svg" width="100%">
 </picture>
 </a>
 
